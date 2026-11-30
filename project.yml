@@ -18,9 +18,9 @@ targets:
     platform: iOS
     sources:
       - path: SmartCalendarPlugin
+        excludes:
+          - Info.plist
       - path: Shared
-    info:
-      path: SmartCalendarPlugin/Info.plist
     dependencies:
       - target: ShareCalendarExtension
         embed: true
@@ -35,9 +35,9 @@ targets:
     platform: iOS
     sources:
       - path: ShareCalendarExtension
+        excludes:
+          - Info.plist
       - path: Shared
-    info:
-      path: ShareCalendarExtension/Info.plist
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.smartcalendar.plugin.share

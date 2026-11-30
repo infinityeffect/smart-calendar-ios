@@ -28,7 +28,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.smartcalendar.plugin
         INFOPLIST_FILE: SmartCalendarPlugin/Info.plist
-        PRODUCT_NAME: 日程规划插件
+        PRODUCT_NAME: SmartCalendarPlugin
 
   ShareCalendarExtension:
     type: app-extension

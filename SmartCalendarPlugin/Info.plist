@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDevelopmentRegion</key>
+  <string>zh-Hans</string>
+  <key>CFBundleDisplayName</key>
+  <string>日程规划插件</string>
+  <key>CFBundleExecutable</key>
+  <string>$(EXECUTABLE_NAME)</string>
+  <key>CFBundleIdentifier</key>
+  <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+  <key>CFBundleInfoDictionaryVersion</key>
+  <string>6.0</string>
+  <key>CFBundleName</key>
+  <string>$(PRODUCT_NAME)</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleShortVersionString</key>
+  <string>1.0.0</string>
+  <key>CFBundleVersion</key>
+  <string>1</string>
+  <key>LSRequiresIPhoneOS</key>
+  <true/>
+  <key>LSApplicationQueriesSchemes</key>
+  <array>
+    <string>calshow</string>
+    <string>x-apple-reminderkit</string>
+  </array>
+  <key>NSCalendarsFullAccessUsageDescription</key>
+  <string>需要访问您的苹果日历以检测时间冲突，并将解析出的日程直接写入原装日历。</string>
+  <key>NSRemindersFullAccessUsageDescription</key>
+  <string>需要访问您的提醒事项以将通知中的截止任务（DDL）自动写入原装提醒事项。</string>
+  <key>NSSiriUsageDescription</key>
+  <string>允许通过 Siri 语音与剪贴板直接调用插件规划日程与提醒。</string>
+  <key>UILaunchScreen</key>
+  <dict/>
+  <key>UISupportedInterfaceOrientations</key>
+  <array>
+    <string>UIInterfaceOrientationPortrait</string>
+  </array>
+</dict>
+</plist>

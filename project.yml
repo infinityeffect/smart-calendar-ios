@@ -1,0 +1,46 @@
+name: SmartCalendarPlugin
+options:
+  bundleIdPrefix: com.smartcalendar
+  deploymentTarget:
+    iOS: "18.0"
+  xcodeVersion: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    GENERATE_INFOPLIST_FILE: NO
+
+targets:
+  SmartCalendarPlugin:
+    type: application
+    platform: iOS
+    sources:
+      - path: SmartCalendarPlugin
+      - path: Shared
+    info:
+      path: SmartCalendarPlugin/Info.plist
+    dependencies:
+      - target: ShareCalendarExtension
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.smartcalendar.plugin
+        INFOPLIST_FILE: SmartCalendarPlugin/Info.plist
+        PRODUCT_NAME: 日程规划插件
+
+  ShareCalendarExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: ShareCalendarExtension
+      - path: Shared
+    info:
+      path: ShareCalendarExtension/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.smartcalendar.plugin.share
+        INFOPLIST_FILE: ShareCalendarExtension/Info.plist
+        PRODUCT_NAME: ShareCalendarExtension
+        APPLICATION_EXTENSION_API_ONLY: YES
